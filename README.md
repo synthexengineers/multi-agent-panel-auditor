@@ -1,4 +1,4 @@
-[English](README.md) | [Espanol](README.es.md)
+[English](README.md) | [Español](README.es.md)
 
 ![Multi-Agent Panel Auditor by Synthex](assets/banner.svg)
 
@@ -172,7 +172,7 @@ multi-agent-panel-auditor/
 
 <div align="center">
   <strong>Built by <a href="https://synthex-engineers.netlify.app">Synthex Engineers</a></strong><br/>
-  Authored by <a href="https://github.com/mininh1206">Daniel Marchena Jimenez</a> |
+  Authored by <a href="https://github.com/mininh1206">Daniel Marchena Jiménez</a> |
   <a href="https://github.com/synthexengineers">GitHub</a> |
   <a href="https://www.linkedin.com/company/synthex-engineers/">LinkedIn</a> |
   <a href="mailto:synthexengineers@gmail.com">synthexengineers@gmail.com</a>

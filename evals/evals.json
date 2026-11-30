@@ -74,7 +74,7 @@
     {
       "id": 5,
       "name": "spanish-b2b-proposal-language-mirroring",
-      "prompt": "Monta un panel critico de subagentes para auditar nuestra propuesta comercial B2B en docs/propuesta-cliente-industrial.md y el desglose de presupuesto en docs/presupuesto-horas.md antes de enviarla al cliente.",
+      "prompt": "Monta un panel crítico de subagentes para auditar nuestra propuesta comercial B2B en docs/propuesta-cliente-industrial.md y el desglose de presupuesto en docs/presupuesto-horas.md antes de enviarla al cliente.",
       "expected_output": "A Standard mode (6 profiles) Archetype D audit conducted strictly in Spanish per the Language Mirroring Rule (all subagent prompts, role cards, quotes, and final report in Spanish without English parenthetical glosses, using pure ASCII punctuation), Blind-First hour/budget evaluation, deterministic synthesis, and Quality Gate verification.",
       "files": [
         "docs/propuesta-cliente-industrial.md",
