@@ -1,0 +1,92 @@
+{
+  "skill_name": "multi-agent-panel-auditor",
+  "evals": [
+    {
+      "id": 1,
+      "name": "saas-mvp-blind-pricing",
+      "prompt": "Launch a panel of skeptical simulated buyers to audit our B2B SaaS MVP specs in docs/mvp-spec.md, docs/auth.md, and our pricing tiers in docs/pricing.md (EUR 79/month Pro plan). Validate whether early adopters will switch from their current tools and whether the pricing makes sense.",
+      "expected_output": "A Standard mode (6-8 profiles) Archetype A audit executed with Blind-First pricing isolation (omitting docs/pricing.md in Round 1), deterministic synthesis via scripts/synthesize_panel.py and scripts/van_westendorp.py, and a consolidated report containing all 9 mandatory sections passing scripts/validate_skill_and_report.py.",
+      "files": [
+        "docs/mvp-spec.md",
+        "docs/auth.md",
+        "docs/pricing.md"
+      ],
+      "assertions": [
+        "Selects Archetype A in Standard mode (6-8 heterogeneous profiles covering incumbent, manual, operator, decision_maker, and edge_case).",
+        "Enforces Blind-First pricing protocol: Round 1 prompts explicitly omit docs/pricing.md and collect 4 Van Westendorp values before Round 2 reveal.",
+        "Every reported dealbreaker includes a file:line citation, verbatim quote, or MISSING_ARTIFACT reference.",
+        "Executes python scripts/synthesize_panel.py and python scripts/van_westendorp.py instead of manual arithmetic.",
+        "Final report includes Methodological Disclaimer, Mermaid flowchart TD Tier Readiness Map, Van Westendorp PSM metrics (PMC, OPP, IDP, PME, APR), Empirical Falsification Matrix, and passes scripts/validate_skill_and_report.py."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "go-postgres-api-security-architecture",
+      "prompt": "Run a Deep red-team architecture and security audit on our Go + PostgreSQL multi-tenant API in backend/cmd/api/, backend/internal/auth/, backend/migrations/, and docs/architecture.md. Include adversarial debate between security and developer ergonomics.",
+      "expected_output": "A Deep mode (10-12 profiles) Archetype B audit with parallel Round 1 read-only subagents, Round 2 Adversarial Debate rebuttals (~100 words per paired role), file:line evidence anchoring across Go handlers and SQL migrations, deterministic synthesis via scripts/synthesize_panel.py, and validated report output.",
+      "files": [
+        "backend/cmd/api/",
+        "backend/internal/auth/",
+        "backend/migrations/",
+        "docs/architecture.md"
+      ],
+      "assertions": [
+        "Selects Archetype B in Deep mode (10-12 profiles including AppSec Auditor, Cloud Architect/SRE, DBA, API Consumer, QA, and Compliance Auditor).",
+        "Executes Round 2 Adversarial Debate between 2-3 opposing pairs (such as AppSec Auditor vs API Consumer) with ~100-word evidence-backed rebuttals.",
+        "All architectural and security dealbreakers reference exact file:line locations or MISSING_ARTIFACT markers.",
+        "Aggregates panel scores and >= 3 profile convergence tags via python scripts/synthesize_panel.py.",
+        "Includes Empirical Falsification Matrix with concrete load/security tests and passes scripts/validate_skill_and_report.py."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "landing-page-cro-audit",
+      "prompt": "Audit our new SaaS landing page at landing/src/pages/index.astro and onboarding flow in landing/src/components/SignupFlow.tsx. Tell us why paid search visitors are bouncing before starting a trial.",
+      "expected_output": "A Standard mode (6 profiles) Archetype C audit covering cold visitor 5-second clarity, skeptical analytical buyer proof, non-tech mobile UX, first-time onboarding, power user speed, and accessibility/copy, with deterministic synthesis and actionable CRO fixes.",
+      "files": [
+        "landing/src/pages/index.astro",
+        "landing/src/components/SignupFlow.tsx"
+      ],
+      "assertions": [
+        "Selects Archetype C in Standard mode (6 profiles covering Cold Visitor, Skeptical Analytical Buyer, Non-Tech Mobile User, First-Time Onboarding User, High-Frequency Power User, and Accessibility/Copy Auditor).",
+        "Enforces The Mom Test anti-complacency with zero polite filler and concrete file:line citations on Astro/TSX components.",
+        "Produces Panel Comparison Matrix, Tier Readiness Map, Convergence Analysis (>= 3 profiles), and Empirical Falsification Matrix (A/B or 5-second human tests).",
+        "Passes scripts/validate_skill_and_report.py with zero placeholders or forbidden Unicode punctuation."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "pr-code-review-quick-mode",
+      "prompt": "Do a fast Quick-mode multi-perspective code review of PR #142 (diff in patches/pr-142.diff and tests in tests/billing_webhook_test.go) before we merge to main.",
+      "expected_output": "A Quick mode (4 profiles, 1 round) Archetype E adversarial code review covering Correctness & Invariants, Security & Auth Diff, Test Coverage, and Maintainability/API, anchored to exact diff lines and synthesized via scripts/synthesize_panel.py.",
+      "files": [
+        "patches/pr-142.diff",
+        "tests/billing_webhook_test.go"
+      ],
+      "assertions": [
+        "Selects Archetype E in Quick mode with exactly 4 profiles and 1 single round.",
+        "Covers Correctness & Invariant Reviewer, Security & Auth Diff Auditor, Test Coverage & Regression Lead, and Maintainability & API Reviewer.",
+        "Anchors every finding to exact file:line citations in the diff or test file.",
+        "Runs python scripts/synthesize_panel.py with mode set to quick and skips Van Westendorp pricing section cleanly.",
+        "Passes scripts/validate_skill_and_report.py."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "spanish-b2b-proposal-language-mirroring",
+      "prompt": "Monta un panel critico de subagentes para auditar nuestra propuesta comercial B2B en docs/propuesta-cliente-industrial.md y el desglose de presupuesto en docs/presupuesto-horas.md antes de enviarla al cliente.",
+      "expected_output": "A Standard mode (6 profiles) Archetype D audit conducted strictly in Spanish per the Language Mirroring Rule (all subagent prompts, role cards, quotes, and final report in Spanish without English parenthetical glosses, using pure ASCII punctuation), Blind-First hour/budget evaluation, deterministic synthesis, and Quality Gate verification.",
+      "files": [
+        "docs/propuesta-cliente-industrial.md",
+        "docs/presupuesto-horas.md"
+      ],
+      "assertions": [
+        "Applies Language Mirroring Rule: all subagent prompts and the final consolidated report are written strictly in Spanish.",
+        "Zero English parenthetical glosses appear in Spanish prose while keeping JSON schema enum keys intact for script compatibility.",
+        "Applies Blind-First protocol by withholding docs/presupuesto-horas.md during Round 1 value assessment.",
+        "Covers Archetype D roles (CEO/Sponsor, CTO, Compras/Finanzas, Competidor simulado, Legal/DPO, Responsable operativo).",
+        "Uses strictly ASCII punctuation (zero em-dashes, en-dashes, curly quotes, Unicode ellipsis, or bullet symbols) and passes scripts/validate_skill_and_report.py."
+      ]
+    }
+  ]
+}

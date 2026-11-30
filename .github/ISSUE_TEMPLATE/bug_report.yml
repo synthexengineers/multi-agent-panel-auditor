@@ -1,0 +1,70 @@
+name: Bug Report
+description: Report a defect in the skill specification, archetypes, Python scripts, or CI checks.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug in **multi-agent-panel-auditor**. Please provide exact reproduction details so maintainers can write a failing test first.
+  - type: input
+    id: version
+    attributes:
+      label: Version or Commit SHA
+      description: Which tag, release, or commit are you using?
+      placeholder: "v2.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      options:
+        - SKILL.md / Prompt Protocol
+        - Panel Archetypes / References
+        - scripts/van_westendorp.py
+        - scripts/synthesize_panel.py
+        - scripts/validate_skill_and_report.py
+        - Documentation / Examples
+        - CI / Packaging
+    validations:
+      required: true
+  - type: input
+    id: python_version
+    attributes:
+      label: Python Version & OS
+      placeholder: "Python 3.12 on Ubuntu 24.04 / Windows 11"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened?
+      description: Clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Exact CLI commands, input JSON/Markdown payloads, or agent invocation steps.
+      value: |
+        1. Run '...'
+        2. Pass input '...'
+        3. Observe error '...'
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Output or Traceback
+      render: text
+    validations:
+      required: false

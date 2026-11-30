@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Multi-Agent Panel Auditor by Synthex</title>
+  <desc id="banner-desc">Adversarial multi-perspective auditing for products, architectures, code, UX, and pricing</desc>
+  <defs>
+    <style>
+      .badge-text {
+        font-family: 'JetBrains Mono', 'Consolas', monospace;
+        font-weight: 700;
+        font-size: 12px;
+        fill: #E0F9B5;
+        letter-spacing: 1.5px;
+      }
+      .title-text {
+        font-family: 'Outfit', 'Segoe UI', sans-serif;
+        font-weight: 800;
+        font-size: 50px;
+        fill: #FFFFFF;
+        letter-spacing: -1px;
+      }
+      .tagline-text {
+        font-family: 'JetBrains Mono', 'Consolas', monospace;
+        font-weight: 500;
+        font-size: 17px;
+        fill: #94A3B8;
+        letter-spacing: 0.2px;
+      }
+    </style>
+  </defs>
+
+  <!-- Charcoal background -->
+  <rect width="1280" height="420" fill="#111111" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.35">
+    <line x1="80" y1="0" x2="80" y2="420" />
+    <line x1="160" y1="0" x2="160" y2="420" />
+    <line x1="240" y1="0" x2="240" y2="420" />
+    <line x1="320" y1="0" x2="320" y2="420" />
+    <line x1="400" y1="0" x2="400" y2="420" />
+    <line x1="480" y1="0" x2="480" y2="420" />
+    <line x1="560" y1="0" x2="560" y2="420" />
+    <line x1="640" y1="0" x2="640" y2="420" />
+    <line x1="720" y1="0" x2="720" y2="420" />
+    <line x1="800" y1="0" x2="800" y2="420" />
+    <line x1="880" y1="0" x2="880" y2="420" />
+    <line x1="960" y1="0" x2="960" y2="420" />
+    <line x1="1040" y1="0" x2="1040" y2="420" />
+    <line x1="1120" y1="0" x2="1120" y2="420" />
+    <line x1="1200" y1="0" x2="1200" y2="420" />
+    <line x1="0" y1="70" x2="1280" y2="70" />
+    <line x1="0" y1="140" x2="1280" y2="140" />
+    <line x1="0" y1="210" x2="1280" y2="210" />
+    <line x1="0" y1="280" x2="1280" y2="280" />
+    <line x1="0" y1="350" x2="1280" y2="350" />
+  </g>
+
+  <!-- Card container -->
+  <rect x="72" y="48" width="1136" height="318" rx="20" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1" />
+
+  <!-- Official Synthex Squircle + Isotipo (exact geometry from github-org-banner.svg) -->
+  <g transform="translate(124, 127)">
+    <rect width="160" height="160" rx="46" fill="#E0F9B5" />
+    <g stroke="#111111" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(32, 45)">
+      <polyline points="35,20 12,40 35,60" />
+      <line x1="47" y1="64" x2="61" y2="16" />
+      <polyline points="73,20 96,40 73,60" />
+    </g>
+  </g>
+
+  <!-- BY SYNTHEX badge pill -->
+  <rect x="332" y="100" width="132" height="28" rx="14" fill="#E0F9B5" fill-opacity="0.12" stroke="#E0F9B5" stroke-width="1" />
+  <text x="398" y="118" text-anchor="middle" class="badge-text">BY SYNTHEX</text>
+
+  <!-- Title -->
+  <text x="332" y="186" class="title-text">Multi-Agent Panel Auditor</text>
+
+  <!-- Pistachio accent bar -->
+  <rect x="332" y="210" width="76" height="4" rx="2" fill="#E0F9B5" />
+
+  <!-- Tagline -->
+  <text x="332" y="248" class="tagline-text">
+    <tspan x="332" dy="0">Adversarial multi-perspective auditing for products,</tspan>
+    <tspan x="332" dy="28">architectures, code, UX, and pricing</tspan>
+  </text>
+
+  <!-- Bottom accent bar -->
+  <rect x="0" y="414" width="1280" height="6" fill="#E0F9B5" />
+</svg>

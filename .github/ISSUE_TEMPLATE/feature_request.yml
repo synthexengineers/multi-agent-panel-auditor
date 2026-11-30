@@ -1,0 +1,51 @@
+name: Feature Request
+description: Propose a new panel archetype, deterministic metric, calibration mode, or validator improvement.
+title: "[Feat]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose an improvement to **multi-agent-panel-auditor**. Remember that all scripts must remain Python 3.10+ stdlib-only with >= 80% test coverage.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Proposal Area
+      options:
+        - New Panel Archetype
+        - Blind-First / Mom Test Protocol Enhancement
+        - Deterministic Script / Math Engine
+        - Validator / Schema Check
+        - Documentation / Example Report
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What auditing blind spot or manual friction does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the expected behavior, inputs, outputs, and CLI flags if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: What workarounds or alternative designs did you evaluate?
+    validations:
+      required: false
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Design Alignment
+      options:
+        - label: Compatible with Python 3.10+ stdlib only (zero external runtime dependencies)
+          required: false
+        - label: Preserves Blind-First isolation and anti-complacency rules
+          required: false

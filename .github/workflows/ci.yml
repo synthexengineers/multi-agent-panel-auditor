@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pytest-cov
+
+      - name: Run pytest with coverage threshold
+        run: pytest --cov=scripts --cov-report=term-missing --cov-fail-under=80
+
+      - name: Run stdlib coverage verifier
+        run: python tests/check_coverage.py
+
+      - name: Validate skill package structure
+        run: python scripts/validate_skill_and_report.py --skill .
+
+      - name: Validate sample audit report
+        run: python scripts/validate_skill_and_report.py --report examples/sample-audit-report.md

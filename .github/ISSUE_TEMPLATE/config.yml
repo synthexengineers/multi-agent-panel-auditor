@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private)
+    url: https://github.com/synthexengineers/multi-agent-panel-auditor/security/advisories/new
+    about: Report security vulnerabilities privately via GitHub Security Advisories instead of public issues.
+  - name: Synthex Engineers Website
+    url: https://synthex-engineers.netlify.app
+    about: Learn more about Synthex Engineers and our engineering ecosystem.
